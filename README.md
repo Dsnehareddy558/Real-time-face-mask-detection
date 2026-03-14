@@ -1,6 +1,19 @@
-# Face Mask Detection Using Tensorflow,Keras,Opencv & Python.
-# For Video Tutorial With Full Explanation 
-# Go This Link:
+#Real-Time Face Mask Detection using CNN, OpenCV and TensorFlow
 
-https://youtube.com/playlist?list=PLWyN7K28ZraTtKR397zW8f03LVcEre732
+This project detects whether a person is wearing a face mask or not in real time using a webcam.
 
+The system uses Computer Vision and Deep Learning techniques to classify faces into two categories:
+1. Mask
+2. No Mask
+
+The model is trained using a Convolutional Neural Network (CNN) and implemented using TensorFlow and OpenCV.
+
+## Technologies Used
+
+- Python
+- OpenCV
+- TensorFlow
+- Keras
+- Matplotlib
+- NumPy
+- Deep Learning (CNN)
